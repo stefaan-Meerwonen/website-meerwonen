@@ -24,8 +24,10 @@ sup{font-family:var(--mono);font-size:.42em;vertical-align:top;position:relative
 .hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
 body.scrolled .hdr{border-bottom-color:var(--line)}
 .hdr .grid{align-items:center;height:64px;font-size:14.5px}
-.brand{grid-column:1/4;display:flex;align-items:center;gap:10px;font-weight:500;letter-spacing:-.01em}
-.brand img{height:22px;width:auto}
+.brand{grid-column:1/4;display:flex;align-items:center;gap:12px;font-weight:500;letter-spacing:-.01em}
+.brand img{width:auto;display:block}
+.brand .g{height:27px}
+.brand .w{height:10px;margin-top:1px}
 .nav{grid-column:5/10;display:flex;gap:4px;flex-wrap:wrap}
 .nav a{color:var(--mute);transition:color .2s}
 .nav a:hover,.nav a.on{color:var(--ink)}
@@ -228,3 +230,7 @@ footer{padding-top:clamp(70px,9vw,130px);border-top:1px solid var(--line);overfl
   .cap{flex-direction:column;gap:2px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+/* footer: logo in plaats van groot woordmerk */
+.f-logo{height:64px;width:auto;margin-bottom:24px}
+.f-bot{margin-top:clamp(56px,7vw,100px)}
