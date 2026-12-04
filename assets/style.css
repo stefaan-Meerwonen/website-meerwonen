@@ -99,6 +99,15 @@ body.scrolled .hdr{border-bottom-color:var(--line)}
 .incl{font-size:clamp(1.9rem,4.4vw,4.3rem);line-height:1.08;letter-spacing:-.035em;font-weight:500;color:var(--ink)}
 .incl span{color:var(--mute);font-weight:400}
 
+/* inbegrepen: specificaties */
+.spec{list-style:none;grid-column:4/13;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap);border-top:1px solid var(--ink)}
+.spec li{padding:22px 0 26px;border-bottom:1px solid var(--line)}
+.spec li .tag{display:block;margin-bottom:10px}
+.spec b{display:block;font-weight:500;font-size:clamp(1.15rem,1.5vw,1.35rem);letter-spacing:-.02em;line-height:1.25;margin-bottom:6px}
+.spec p{font-size:15px;max-width:44ch}
+.incl{font-size:clamp(1.8rem,3.6vw,3.5rem)}
+.incl-lead,.incl-note{grid-column:4/13}
+
 /* werkwijze */
 .rows{list-style:none;grid-column:5/13}
 .rows li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr);gap:var(--gap);padding:22px 0;border-top:1px solid var(--line)}
@@ -147,7 +156,7 @@ body.scrolled .hdr{border-bottom-color:var(--line)}
 /* projectpagina */
 .p-title{padding-top:clamp(40px,6vw,90px)}
 .p-title .back{grid-column:1/13;margin-bottom:clamp(28px,4vw,60px)}
-.p-title h1{grid-column:1/9;font-size:clamp(4rem,14vw,14rem);letter-spacing:-.06em;line-height:.88}
+.p-title h1{grid-column:1/9;font-size:clamp(3.2rem,9.5vw,11rem);letter-spacing:-.055em;line-height:.9}
 .p-title .side{grid-column:9/13;align-self:end;padding-bottom:1.2vw}
 .p-title .side p{font-size:17px;color:var(--ink);line-height:1.45}
 .facts{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--gap);margin-top:clamp(40px,5vw,72px);padding:18px 0;border-top:1px solid var(--ink)}
@@ -205,7 +214,7 @@ footer{padding-top:clamp(70px,9vw,130px);border-top:1px solid var(--line);overfl
   .hdr .right{grid-column:8/13}
   .hdr .right .mail{display:none}
   .menu-btn{display:block}
-  .lead,.body,.rows,.ct-big,.ct-form,.grond-img,.grond-txt{grid-column:1/13}
+  .lead,.body,.rows,.ct-big,.ct-form,.grond-img,.grond-txt,.spec,.incl-lead,.incl-note{grid-column:1/13}
   .lead{margin-bottom:22px}
   .contact .lead{margin-bottom:14px}
   .grond-txt{margin-top:40px}
@@ -222,6 +231,7 @@ footer{padding-top:clamp(70px,9vw,130px);border-top:1px solid var(--line);overfl
   .p7 img,.p5 img{height:auto;aspect-ratio:4/3}
   .cols2{grid-template-columns:1fr}
   .rows li{grid-template-columns:1fr;gap:8px}
+  .spec{grid-template-columns:1fr}
   .idx a{padding:18px 0}
   .idx .n{grid-column:1/3}.idx .t{grid-column:3/12}.idx .l{display:none}.idx .lots{grid-column:3/13;grid-row:2;flex-direction:row;flex-wrap:wrap;gap:4px 16px;margin-top:10px}.idx .lot{font-size:13.5px}
   .f{grid-template-columns:1fr}
@@ -232,5 +242,5 @@ footer{padding-top:clamp(70px,9vw,130px);border-top:1px solid var(--line);overfl
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 
 /* footer: logo in plaats van groot woordmerk */
-.f-logo{height:64px;width:auto;margin-bottom:24px}
+.f-logo{display:block;height:56px;width:auto;margin-bottom:22px}
 .f-bot{margin-top:clamp(56px,7vw,100px)}
